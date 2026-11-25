@@ -1,0 +1,18 @@
+{
+  "title": "Eine Kerbe im Bild",
+  "category": "Computer Vision",
+  "task": "Wie lässt sich eine kleine Unregelmässigkeit an einem Bauteil im Kamerabild sichtbar machen?",
+  "contribution": "In dieser Illustration zeigt ein enger Bildausschnitt, wo die Oberfläche vom regelmässigen Muster abweicht.",
+  "result": "Die Markierung lenkt den Blick auf die Kerbe am Innenrand der dargestellten Fläche.",
+  "media": [
+    {
+      "type": "image",
+      "file": "bauteile.jpg",
+      "alt": "Acht ringförmige Teile. Vier helle Winkel markieren eine Kerbe am unteren rechten Ring.",
+      "caption": "Synthetisches Prüfbild mit markierter Kerbe."
+    }
+  ],
+  "example": true,
+  "order": 10,
+  "links": []
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Ein Impuls im Messverlauf",
+  "category": "Signalverarbeitung",
+  "task": "Wie hebt sich ein kurzer Ausschlag vom Grundsignal ab?",
+  "contribution": "Für dieses Beispiel überlagert eine kurze Schwingung das Grundsignal. Im Film wandert sie durch das Beobachtungsfenster.",
+  "result": "Die Dauer und Form des Ereignisses sind im zeitlichen Verlauf sichtbar.",
+  "media": [
+    {
+      "type": "video",
+      "file": "signal.mp4",
+      "poster": "signal.png",
+      "alt": "Ein kurzer Schwingungsimpuls bewegt sich durch ein ruhiges Signal.",
+      "caption": "Synthetischer Signalverlauf · 4 Sekunden · ohne Ton."
+    }
+  ],
+  "example": true,
+  "order": 20,
+  "links": []
+}
