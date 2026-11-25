@@ -1,0 +1,27 @@
+# Private drafts from PROJEKTAUFTRAG.md – review, then copy into projects/
+portfolio-export/
+
+# Leftover staging dirs if build.py is interrupted (tempfile.TemporaryDirectory in repo root)
+/tmp*/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets / local config
+.env
+.env.*
+.claude/settings.local.json
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

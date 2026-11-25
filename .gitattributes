@@ -1,0 +1,12 @@
+# Source media in Git LFS
+*.jpg  filter=lfs diff=lfs merge=lfs -text
+*.jpeg filter=lfs diff=lfs merge=lfs -text
+*.png  filter=lfs diff=lfs merge=lfs -text
+*.webp filter=lfs diff=lfs merge=lfs -text
+*.gif  filter=lfs diff=lfs merge=lfs -text
+*.mp4  filter=lfs diff=lfs merge=lfs -text
+*.webm filter=lfs diff=lfs merge=lfs -text
+
+# docs/ is served by GitHub Pages (branch deploy), which does NOT resolve LFS
+# pointers. Keep the generated site as regular git blobs.
+docs/** !filter !diff !merge -text
