@@ -1,0 +1,29 @@
+{
+  "title": "Bewegung als Spielsteuerung",
+  "category": "Computer Vision",
+  "partner": "In Zusammenarbeit mit den SCRJ Lakers",
+  "order": 10,
+  "example": false,
+  "task": "Zusammen mit den SCRJ Lakers entstand in einem Innosuisse-Projekt ein Trainingssystem, das schnelles Reagieren auf Unvorhergesehenes schult. Auf Wand und Boden leuchten farbige Felder mit Symbolen auf. Die Spielerinnen und Spieler berühren nur Felder mit dem gesuchten Symbol, und zwar mit der Hand oder dem Fuss der Seite, die die Farbe vorgibt – das Spiel muss diese Bewegung ohne Controller als Eingabe erkennen.",
+  "contribution": "Ich habe die kamerabasierte Erfassung der Körperhaltung trainiert und mit der Spiellogik verbunden, sodass das Spiel die Position von Händen und Füssen laufend mit den eingeblendeten Feldern abgleicht. Bei einem Treffer bestätigt es das Feld mit einem grünen Ring und einem Erfolgston, bei einem falschen Feld ertönt ein Fehlerton.",
+  "result": "Das System ist im Trainingsanhänger der SCRJ Lakers vor der St.Galler Kantonalbank Arena im Einsatz. Die Profis absolvieren damit Trainings- und Testdurchgänge, deren Punkte und Reaktionszeiten automatisch gespeichert werden.",
+  "media": [
+    {
+      "type": "video",
+      "file": "skelett-erfassung.mp4",
+      "poster": "skelett-erfassung-poster.jpg",
+      "alt": "Ein farbiges Skelett aus Linien macht in einem schematischen Raum mit Bildschirmwand und mehreren Kameras Ausfallschritte und bewegt die Arme.",
+      "caption": "Rekonstruierte Körperpunkte einer Person in Bewegung, dargestellt im Raummodell. Die Punkte von Händen und Füssen sind die Eingabe, mit der das Spiel einen Treffer auf einem Feld erkennt."
+    }
+  ],
+  "links": [
+    {
+      "label": "Einblick ins Training bei den SCRJ Lakers",
+      "url": "https://www.lakers.ch/de/news/ki-training-soll-lakers-profis-schneller-machen"
+    },
+    {
+      "label": "Projektbeschrieb der OST",
+      "url": "https://www.ost.ch/de/projekt/exergame-trainingssystem-fuer-eishockeyspieler-innen-new6835c8066932e689316153"
+    }
+  ]
+}

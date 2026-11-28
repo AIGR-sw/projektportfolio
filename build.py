@@ -49,17 +49,17 @@ def figure(item, folder, out):
 def build(out):
     profile = read(ROOT/"profile.json")
     projects = [(p.parent, read(p)) for p in (ROOT/"projects").glob("*/project.json")]
-    groups, articles = {}, []
+    entries, articles = [], []
     hero = ""
     for folder, data in sorted(projects, key=lambda pair: (pair[1]["order"], pair[0].name)):
         slug = folder.name
         if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug) or slug in {"oben","inhalt","projekte"}:
             raise ValueError(f"Ungültiger Slug: {slug}")
-        title, category = field(data,"title"), field(data,"category")
-        groups.setdefault(category, []).append(f'<a href="#{slug}">{title}</a>')
+        title = field(data,"title")
+        entries.append(f'<a href="#{slug}">{title}</a>')
         if type(data["example"]) is not bool:
             raise ValueError("example muss true oder false sein")
-        sample = " · Fiktives Beispiel" if data["example"] else ""
+        sample = "Fiktives Beispiel" if data["example"] else ""
         figures = "".join(figure(m,folder,out) for m in data["media"])
         if not hero and data["media"] and data["media"][0]["type"] == "image":
             hero = figure(data["media"][0],folder,out)
@@ -72,11 +72,13 @@ def build(out):
                 raise ValueError("Quelle braucht eine öffentliche HTTPS-Adresse")
             links.append(f'<a href="{field(link,"url")}">{field(link,"label")}</a>')
         gallery = f'<div>{figures}</div>' if figures else ""
-        articles.append(f'<article class="project" id="{slug}"><p class="category">{category}{sample}</p><h3>{title}</h3><div class="body">{gallery}<div><dl>{details}</dl><div class="sources">{"".join(links)}</div></div></div></article>')
+        sample_label = f'<p class="category">{sample}</p>' if sample else ""
+        partner = f'<p class="partner">{field(data,"partner")}</p>' if "partner" in data else ""
+        articles.append(f'<article class="project" id="{slug}">{sample_label}{partner}<h3>{title}</h3><div class="body">{gallery}<div><dl>{details}</dl><div class="sources">{"".join(links)}</div></div></div></article>')
     if profile["portrait"]:
         portrait = asset(ROOT,profile["portrait"],out/"media"/"profil",IMAGES)
         hero = f'<figure class="portrait"><img src="media/profil/{portrait}" alt="{field(profile,"portrait_alt")}"></figure>'
-    index = "".join(f'<div><strong>{cat}</strong>{"".join(items)}</div>' for cat,items in groups.items())
+    index = "".join(f"<li>{entry}</li>" for entry in entries)
     name = field(profile,"name")
     heading = field(profile,"headline")
     html = f'''<!doctype html>
@@ -85,7 +87,7 @@ def build(out):
 <body id="oben"><a class="skip" href="#inhalt">Zum Inhalt</a>
 <header><strong>{name}</strong><a href="#projekte">Projektübersicht</a></header>
 <main id="inhalt"><section class="hero"><div><h1>{heading}</h1><p>{field(profile,"intro")}</p></div>{hero}</section>
-<nav class="index" id="projekte" aria-label="Projektübersicht"><h2>Projekte</h2><div class="groups">{index}</div></nav>
+<nav class="index" id="projekte" aria-label="Projektübersicht"><h2>Projekte</h2><ul class="project-links">{index}</ul></nav>
 {"".join(articles)}</main><footer><span>{name}</span><a href="#oben">Zum Seitenanfang</a></footer></body></html>'''
     (out/"index.html").write_text(html,encoding="utf-8")
     shutil.copyfile(ROOT/"style.css",out/"style.css")
