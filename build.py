@@ -61,8 +61,6 @@ def build(out):
             raise ValueError("example muss true oder false sein")
         sample = "Fiktives Beispiel" if data["example"] else ""
         figures = "".join(figure(m,folder,out) for m in data["media"])
-        if not hero and data["media"] and data["media"][0]["type"] == "image":
-            hero = figure(data["media"][0],folder,out)
         details = "".join(f'<dt>{label}</dt><dd>{field(data,key)}</dd>' for key,label in
                           [("task","Aufgabe"),("contribution","Zur Illustration" if sample else "Mein Beitrag"),("result","Ergebnis")])
         links = []
