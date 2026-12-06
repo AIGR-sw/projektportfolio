@@ -11,8 +11,8 @@
       "type": "video",
       "file": "rollende-prognose.mp4",
       "poster": "rollende-prognose-poster.jpg",
-      "alt": "Säulendiagramm mit monatlichen Verkäufen. Rechts der Linie «heute» erscheint eine grüne Prognose für die nächsten drei Monate, daneben ihre Bestandteile. Danach wächst die Säule des tatsächlichen Verkaufs in den ersten Prognosemonat hinein, und die Linie rückt einen Monat weiter.",
-      "caption": "Illustration mit synthetischen Daten. Monat für Monat schätzt das Modell die nächsten drei Monate und zeigt, wie sich die Zahl aus Niveau, Entwicklung, Saison und jüngster Abweichung zusammensetzt. Danach trifft der tatsächliche Verkauf ein."
+      "alt": "Säulendiagramm mit monatlichen Verkäufen. Rechts der Linie «heute» erscheint eine grüne Prognose für die nächsten drei Monate. Danach wächst die Säule des tatsächlichen Verkaufs in den ersten Prognosemonat hinein, und die Linie rückt einen Monat weiter.",
+      "caption": "Illustration mit synthetischen Daten. Monat für Monat schätzt das Modell die nächsten drei Monate. Danach trifft der tatsächliche Verkauf ein."
     }
   ],
   "links": []
