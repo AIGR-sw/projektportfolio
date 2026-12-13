@@ -12,7 +12,7 @@
       "file": "durchfahrt.mp4",
       "poster": "durchfahrt.jpg",
       "alt": "Ein Lastwagen mit Anhänger fährt unter einem Sensor hindurch, dabei entsteht sein Höhenprofil. Anschliessend fährt ein Auswertefenster über das Profil, und schrittweise erscheinen farbige Abschnitte für Führerhaus, Deichsel und Anhänger sowie die erkannte Fahrzeugklasse.",
-      "caption": "Der Sensor erfasst während der Durchfahrt ein Höhenprofil. Ein neuronales Netz wertet es direkt im Sensor aus und bestimmt die Fahrzeugklasse sowie die Lage bestimmter Merkmale. Vereinfachte Illustration mit synthetischen Daten."
+      "caption": "Der Sensor erfasst während der Durchfahrt ein Höhenprofil. Ein neuronales Netz wertet es direkt im Sensor aus und bestimmt die Fahrzeugklasse sowie die Lage bestimmter Merkmale."
     }
   ],
   "links": []

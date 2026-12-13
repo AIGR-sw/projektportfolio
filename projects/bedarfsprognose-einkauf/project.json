@@ -3,16 +3,16 @@
   "category": "Datenanalyse",
   "order": 20,
   "example": false,
-  "task": "Ein Handelsunternehmen kauft Ware für mehrere hundert Einkaufsgruppen ein, viele davon mit ausgeprägter Saison und deutlichen Spitzen. Damit weder Engpässe noch Überbestände entstehen, muss der Einkauf für jede Gruppe abschätzen, wie viel in den kommenden Monaten verkauft wird. Bisher wurde diese Prognose sehr rudimentär gehalten.",
+  "task": "Ein Handelsunternehmen kauft Ware für mehrere hundert Einkaufsgruppen ein, viele davon mit ausgeprägter Saison und deutlichen Spitzen. Damit weder Engpässe noch Überbestände entstehen, muss der Einkauf für jede Gruppe abschätzen, wie viel in den kommenden Monaten verkauft wird.",
   "contribution": "Ich habe ein Prognosemodell entwickelt, das für jede Einkaufsgruppe jeden Monat eine neue Prognose erstellt. Es setzt die Prognose aus den folgenden vier Faktoren zusammen: Übliches Niveau, längerfristige Entwicklung, Saisonmuster und jüngste Abweichung vom erwarteten Verlauf. Jeder Faktor wird nur so weit übernommen, wie die Historie ihn klar belegt.",
-  "result": "Das Modell wird im System des Kunden eingebunden und soll den Einkäuferinnen und Einkäufern als Grundlage für ihre Bestellentscheide dienen. Damit lässt sich der Bedarf jeder Einkaufsgruppe erstmals mehrere Monate im Voraus abschätzen, sodass auch saisonale Spitzen frühzeitig eingeplant werden können. Die Auswertung hat gezeigt, dass die Prognose bei neun von zehn Gruppen den Verkauf besser schätzte. Zudem ist zu jeder Prognose ersichtlich, welcher Faktor sie treibt.",
+  "result": "Das Modell wird im System des Kunden eingebunden und soll den Einkäuferinnen und Einkäufern als Grundlage für ihre Bestellentscheide dienen. Damit lässt sich der Bedarf jeder Einkaufsgruppe erstmals mehrere Monate im Voraus abschätzen, sodass auch saisonale Spitzen frühzeitig eingeplant werden können. Die Auswertung hat gezeigt, dass die Prognose bei neun von zehn Gruppen den Verkauf besser schätzt als bisher. Zudem ist zu jeder Prognose ersichtlich, welcher Faktor sie treibt.",
   "media": [
     {
       "type": "video",
       "file": "rollende-prognose.mp4",
       "poster": "rollende-prognose-poster.jpg",
       "alt": "Säulendiagramm mit monatlichen Verkäufen. Rechts der Linie «heute» erscheint eine grüne Prognose für die nächsten drei Monate. Danach wächst die Säule des tatsächlichen Verkaufs in den ersten Prognosemonat hinein, und die Linie rückt einen Monat weiter.",
-      "caption": "Monat für Monat schätzt das Modell die nächsten drei Monate. Danach trifft der tatsächliche Verkauf ein."
+      "caption": "Monat für Monat schätzt das Modell den Verkauf der nächsten drei Monate. Danach trifft der tatsächliche Verkauf ein."
     }
   ],
   "links": []

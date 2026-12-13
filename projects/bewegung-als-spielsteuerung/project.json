@@ -13,7 +13,7 @@
       "file": "skelett-erfassung.mp4",
       "poster": "skelett-erfassung-poster.jpg",
       "alt": "Ein farbiges Skelett aus Linien macht in einem schematischen Raum mit Bildschirmwand und mehreren Kameras Ausfallschritte und bewegt die Arme.",
-      "caption": "Mehrere Kameras erfassen die spielende Person. Daraus entsteht laufend ein Skelett im Raum, an dem das Spiel erkennt, wann eine Hand oder ein Fuss ein Feld berührt. Video 1,5-fach beschleunigt."
+      "caption": "Mehrere Kameras erfassen die spielende Person. Basierend darauf wird laufend ein 3D-Skelett im Raum berechnet, an dem das Spiel erkennt, wann eine Hand oder ein Fuss ein Feld berührt."
     }
   ],
   "links": [
