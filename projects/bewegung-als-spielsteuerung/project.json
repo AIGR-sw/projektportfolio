@@ -4,16 +4,16 @@
   "partner": "In Zusammenarbeit mit den SCRJ Lakers",
   "order": 10,
   "example": false,
-  "task": "Die SCRJ Lakers wollten trainieren, wie schnell ihre Profis auf Unvorhergesehenes reagieren. Gemeinsam mit dem Club entstand dafür ein Spiel, bei dem auf Wand und Boden Felder aufleuchten, die man blitzschnell mit der richtigen Hand oder dem richtigen Fuss berühren muss.",
-  "contribution": "Ich habe das gesamte System technisch umgesetzt. Von der Auswahl und Installation der Kameras und übrigen Hardware über eine selbst trainierte Bewegungserkennung bis zum Spiel selbst. So erkennt das Spiel ohne Controller oder Sensoren am Körper, welches Feld mit welcher Hand oder welchem Fuss berührt wurde.",
-  "result": "Die Profis der SCRJ Lakers trainieren damit in einem Anhänger vor der St.Galler Kantonalbank Arena und können ohne Ausrüstung sofort loslegen. Punkte und Reaktionszeiten werden automatisch in einer Datenbank gespeichert, sodass sich Fortschritte verfolgen lassen.",
+  "task": "Die SCRJ Lakers wollten die Reaktionsfähigkeit ihrer Profis gezielt trainieren. Gemeinsam mit dem Verein wurde dafür ein Exergame entwickelt. Auf Wand und Boden leuchten Felder auf, die blitzschnell mit der richtigen Hand oder dem richtigen Fuss berührt werden müssen.",
+  "contribution": "Ich habe das gesamte System technisch entwickelt und aufgebaut, von der Auswahl und Installation der Hardware über die selbst trainierte Bewegungserkennung bis zum Spiel. Weil die Bewegungserkennung allein mit Kameras arbeitet, braucht es weder Controller noch Sensoren am Körper.",
+  "result": "Die Profis der SCRJ Lakers trainieren damit in einem Anhänger vor der St.Galler Kantonalbank Arena und können ohne Ausrüstung direkt einsteigen. Punkte und Reaktionszeiten werden automatisch in einer Datenbank erfasst, damit sich Fortschritte verfolgen lassen.",
   "media": [
     {
       "type": "video",
       "file": "skelett-erfassung.mp4",
       "poster": "skelett-erfassung-poster.jpg",
       "alt": "Ein farbiges Skelett aus Linien macht in einem schematischen Raum mit Bildschirmwand und mehreren Kameras Ausfallschritte und bewegt die Arme.",
-      "caption": "Aus den Bildern mehrerer Kameras entsteht laufend ein Skelett der spielenden Person im Raum. Daran erkennt das Spiel, wann eine Hand oder ein Fuss ein Feld trifft."
+      "caption": "Mehrere Kameras erfassen die spielende Person. Daraus entsteht laufend ein Skelett im Raum, an dem das Spiel erkennt, wann eine Hand oder ein Fuss ein Feld berührt. Video 1,5-fach beschleunigt."
     }
   ],
   "links": [
