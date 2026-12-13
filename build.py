@@ -77,16 +77,22 @@ def build(out):
         portrait = asset(ROOT,profile["portrait"],out/"media"/"profil",IMAGES)
         hero = f'<figure class="portrait"><img src="media/profil/{portrait}" alt="{field(profile,"portrait_alt")}"></figure>'
     index = "".join(f"<li>{entry}</li>" for entry in entries)
+    contact = []
+    for link in profile.get("contact", []):
+        url = urlsplit(link["url"])
+        if not (url.scheme == "mailto" or (url.scheme == "https" and url.hostname)):
+            raise ValueError("Kontakt braucht eine HTTPS- oder mailto-Adresse")
+        contact.append(f'<a href="{field(link,"url")}">{field(link,"label")}</a>')
     name = field(profile,"name")
     heading = field(profile,"headline")
     html = f'''<!doctype html>
 <html lang="de-CH"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{name} · {heading}</title><link rel="stylesheet" href="style.css"></head>
 <body id="oben"><a class="skip" href="#inhalt">Zum Inhalt</a>
-<header><strong>{name}</strong><a href="#projekte">Projektübersicht</a></header>
-<main id="inhalt"><section class="hero"><div><h1>{heading}</h1><p>{field(profile,"intro")}</p></div>{hero}</section>
+<header><a class="brand" href="#oben">{name}</a><span class="credentials">{field(profile,"credentials")}</span></header>
+<main id="inhalt"><section class="hero"><h1>{heading}</h1><div class="intro">{hero}<p>{field(profile,"intro")}</p></div></section>
 <nav class="index" id="projekte" aria-label="Projektübersicht"><h2>Projekte</h2><ul class="project-links">{index}</ul></nav>
-{"".join(articles)}</main><footer><span>{name}</span><a href="#oben">Zum Seitenanfang</a></footer></body></html>'''
+{"".join(articles)}</main><footer><div class="about"><strong>{name}</strong></div><nav class="footer-links" aria-label="Kontakt">{"".join(contact)}<a href="#oben">Nach oben ↑</a></nav></footer></body></html>'''
     (out/"index.html").write_text(html,encoding="utf-8")
     shutil.copyfile(ROOT/"style.css",out/"style.css")
     (out/".nojekyll").touch()

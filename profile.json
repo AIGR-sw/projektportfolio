@@ -1,7 +1,9 @@
 {
-  "name": "Simon",
+  "name": "Simon Walser",
+  "credentials": "MSc Data Science · BSc Elektrotechnik",
   "headline": "Ausgewählte Produktentwicklungen",
-  "intro": "Mein Weg führte von der Elektroinstallation über das Elektrotechnikstudium an eine Fachhochschule. Hier zeige ich Arbeiten aus der Computer Vision.",
-  "portrait": "",
-  "portrait_alt": ""
+  "intro": "Ich entwickle KI-Systeme vom Sensor bis zur fertigen Anwendung. Mein Weg führte von der Elektroinstallation über die Elektrotechnik und die industrielle Bildverarbeitung zur Data Science. Heute verantworte ich am Institut für angewandte KI der OST Praxisprojekte mit Industriepartnern in Computer Vision, Deep Learning und Signalverarbeitung.",
+  "portrait": "portrait.jpg",
+  "portrait_alt": "Porträtfoto von Simon",
+  "contact": []
 }
