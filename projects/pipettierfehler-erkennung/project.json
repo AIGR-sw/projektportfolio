@@ -1,0 +1,25 @@
+{
+  "title": "Anomalieerkennung für Pipettierroboter",
+  "category": "Signalverarbeitung",
+  "partner": "In Zusammenarbeit mit Tecan",
+  "order": 30,
+  "example": false,
+  "task": "Pipettierroboter von Tecan dosieren in Laboren Flüssigkeiten vollautomatisch. Gelangen dabei Luftblasen oder Gerinnsel in die Pipettenspitze, wird die Probe ungenau dosiert. Solche Fehler sollten automatisch am Druckverlauf erkannt werden, den ein Sensor beim Pipettieren aufzeichnet.",
+  "contribution": "Ich habe die Idee des Verfahrens entwickelt und es als Prototyp mit Demo-Oberfläche umgesetzt. Aus vielen gleichartigen Pipettiervorgängen bildet das Verfahren eine typische Druckkurve mit Toleranzband. Verläuft die Kurve eines neuen Vorgangs zu lange ausserhalb dieses Bands, wird er als fehlerhaft gemeldet.",
+  "result": "Weil fehlerfreie Vorgänge laufend in die typische Kurve einfliessen, lernt die Fehlererkennung direkt am Gerät mit. Nach einer bestimmten Zahl von Vorgängen schaltet sie sich ohne weitere Einstellungen selbst ein. Tecan hat das Verfahren in Europa, den USA und China zum Patent angemeldet, mit mir als Miterfinder.",
+  "media": [
+    {
+      "type": "video",
+      "file": "toleranzband.mp4",
+      "poster": "toleranzband-poster.jpg",
+      "alt": "Liniendiagramm von Druck über Zeit. Graue Druckkurven gleichartiger Pipettiervorgänge sammeln sich, daraus entstehen eine dunkelgrüne typische Kurve und ein hellgrünes Toleranzband. Ein neuer Vorgang verläuft innerhalb des Bands und wird übernommen. Ein weiterer weicht in der Mitte deutlich nach oben ab, dieser Abschnitt wird rot markiert und ein Fehler gemeldet.",
+      "caption": "Aus vielen gleichartigen Pipettiervorgängen entsteht eine typische Druckkurve mit Toleranzband. Unauffällige Vorgänge fliessen laufend ein."
+    }
+  ],
+  "links": [
+    {
+      "label": "Patentanmeldung EP 4390944: Klassifizierung von Pipettiervorgängen mit Mittelwerten von Druckkurven",
+      "url": "https://register.epo.org/application?number=EP22214850&publication=EP4390944"
+    }
+  ]
+}
