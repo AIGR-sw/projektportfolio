@@ -4,15 +4,15 @@
   "order": 100,
   "example": false,
   "task": "Ein Sensor über der Fahrbahn erfasst vorbeifahrende Fahrzeuge. Aus diesen Daten soll er die Fahrzeugklasse bestimmen und erkennen, wo Merkmale wie Führerhaus, Deichsel, Anhänger oder Auflieger liegen. Die Auswertung muss in Echtzeit direkt im Sensor auf einem Mikrocontroller laufen.",
-  "contribution": "Ich entwarf das neuronale Netz, das die Sensordaten auswertet: Es liest das Höhenprofil eines Fahrzeugs von vorne nach hinten, bestimmt daraus Klasse und Merkmale und ist dabei möglichst kompakt gehalten. Im Zweierteam trainierten und evaluierten wir das Netz und optimierten es für die Echtzeitausführung auf dem Mikrocontroller.",
-  "result": "Ergebnis ist ein Prototyp, der auf aufgezeichneten Verkehrsdaten trainiert und für den Mikrocontroller umgewandelt ist. Die Fahrzeugklassifizierung wird als neue Funktion in die nächste Sensorgeneration eingebaut.",
+  "contribution": "Ich habe das neuronale Netz zur Fahrzeugklassifizierung entworfen und das gesamte Training aufgesetzt. Im Zweierteam haben wir das Netz anschliessend getestet und optimiert, dass es in Echtzeit auf dem Mikrocontroller läuft.",
+  "result": "Der Prototyp ist fertig trainiert und für den Mikrocontroller aufbereitet. In der nächsten Sensorgeneration kommt die Fahrzeugklassifizierung als neue Funktion hinzu.",
   "media": [
     {
       "type": "video",
       "file": "durchfahrt.mp4",
       "poster": "durchfahrt.jpg",
       "alt": "Ein Lastwagen mit Anhänger fährt unter einem Sensor hindurch, dabei entsteht sein Höhenprofil. Anschliessend fährt ein Auswertefenster über das Profil, und schrittweise erscheinen farbige Abschnitte für Führerhaus, Deichsel und Anhänger sowie die erkannte Fahrzeugklasse.",
-      "caption": "Der Sensor erfasst während der Durchfahrt ein Höhenprofil. Ein neuronales Netz wertet es direkt im Sensor aus und bestimmt die Fahrzeugklasse sowie die Lage von Führerhaus, Deichsel und Anhänger. Vereinfachte Illustration mit synthetischen Daten."
+      "caption": "Der Sensor erfasst während der Durchfahrt ein Höhenprofil. Ein neuronales Netz wertet es direkt im Sensor aus und bestimmt die Fahrzeugklasse sowie die Lage bestimmter Merkmale. Vereinfachte Illustration mit synthetischen Daten."
     }
   ],
   "links": []
